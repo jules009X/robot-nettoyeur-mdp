@@ -1,0 +1,22 @@
+LE ROBOT NETTOYEUR - IA AVANCEE
+APEDOH K. S. A. Jules et JANATI Samy
+
+Fichiers principaux
+- robot_nettoyeur.ipynb : notebook exécuté, avec les explications, le schéma et les résultats.
+- robot_nettoyeur.py : mêmes cellules de code, sous forme de script Python.
+- output/pdf/rapport_robot_nettoyeur_APEDOH_JANATI.pdf : rapport de 3 pages.
+- schema_mdp.png et schema_mdp.svg : schéma du MDP.
+- schema_mdp.py : code permettant de redessiner le schéma.
+- resultats/influence_parametres.png : changements de politique selon e et pDust.
+
+Utilisation du notebook
+Ouvrir robot_nettoyeur.ipynb dans Jupyter, VS Code ou Google Colab.
+Le schéma et les résultats sont déjà intégrés au notebook.
+Exécuter les cellules dans l'ordre. Si nécessaire, décommenter la ligne %pip de la première cellule de code.
+
+Utilisation du script (Python 3.12)
+python -m pip install -r requirements.txt
+python robot_nettoyeur.py
+
+Les paramètres numériques sont des choix d'étude, explicités dans le notebook et le rapport.
+Les fichiers originaux du cours et de l'énoncé n'ont pas été modifiés.
